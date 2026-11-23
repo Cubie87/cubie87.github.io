@@ -1,6 +1,6 @@
 # My Setup and Other Things
 
-This page is essentially a quick reference guide for me when I set up new computers to ensure that I have a consistent and familiar experience across devices. The focus is on Debian, but can be adapted for other flavours as neededc.
+This page is essentially a quick reference guide for me when I set up new computers to ensure that I have a consistent and familiar experience across devices. The focus is on Debian, but can be adapted for other flavours as needed.
 
 ~~I daily windows, so WSL, and am actively working to move to Linux (debian) for my daily driver (laptop).~~
 
@@ -49,7 +49,7 @@ git config --global core.editor "vim"
 sudo systemctl enable bluetooth
 
 # give user permissions to read/write to serial devices
-sud usermod -aG dialout
+sudo usermod -aG dialout $USER
 ```
 
 
