@@ -62,6 +62,23 @@ sudo update-grub
 ```
 
 
+### Power Management
+
+For the Framework Laptop 13 AMD
+
+```sh
+sudo apt install power-profiles-daemon
+sudo power-profiles-daemon
+sudo systemctl enable --now power-profiles-daemon
+sudo powerprofilesctl
+```
+
+For all other devices
+```sh
+sudo apt install tlp
+sudo tlp start
+```
+
 
 ### GUI Programs
 Requires external repos/pgp keys that may change.
