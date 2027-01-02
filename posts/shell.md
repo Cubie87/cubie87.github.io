@@ -68,7 +68,6 @@ For the Framework Laptop 13 AMD
 
 ```sh
 sudo apt install power-profiles-daemon
-sudo power-profiles-daemon
 sudo systemctl enable --now power-profiles-daemon
 sudo powerprofilesctl
 ```
@@ -109,6 +108,7 @@ sudo apt install libwebkit2gtk-4.1-dev
 ```sh
 cd ~
 echo '\n\n'alias :yt-dlp=\'/home/$USER/yt-dlp --no-overwrites --merge-output-format \"mkv\" --output \"'%(upload_date)s - %(title)s-%(id)s.%(ext)s'\"\'  >> .zshrc
+echo '\n\n'alias :yttt=\'/home/$USER/yt-dlp -x --audio-format mp3 --embed-thumbnail --add-metadata --output "%(title).45s.%(ext)s"'
 ```
 
 
